@@ -1,0 +1,15 @@
+{
+  "name": "hardhat-old",
+  "version": "1.0.0",
+  "description": "This is hardhat testing for version lesser than 3",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test"
+  },
+  "author": "Shruti Terdale",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "hardhat": "^2.28.2"
+  }
+}
